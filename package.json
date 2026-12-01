@@ -1,0 +1,20 @@
+{
+  "name": "mathpath-terminal",
+  "version": "1.0.0",
+  "description": "MathPath Major Project — Community-Driven Personalized Mathematics Learning Roadmap Terminal Application",
+  "type": "module",
+  "bin": {
+    "mathpath": "./bin/mathpath.js"
+  },
+  "scripts": {
+    "start": "node ./bin/mathpath.js",
+    "test": "node --test tests/*.test.js",
+    "inspect": "node ./bin/mathpath.js inspect",
+    "export:md": "node ./bin/mathpath.js export --format md"
+  },
+  "author": "Jigyasu Kalyan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
